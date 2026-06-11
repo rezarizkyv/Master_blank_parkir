@@ -1,0 +1,176 @@
+ SMKN 1 CIBINONG 
+ASSESMENT SUMATIF AKHIR TAHUN GENAP 2025 - 2026 
+WEB AND MOBILE DEVELOPMENT 
+ 
+1. Buat aplikasi Parkir Kendaraan menggunakan Laravel yang telah disediakan dengan rancangan database seperti berikut ini: 
+ 
+2. Buat halaman untuk menampilkan data Location: 
+ 
+ 
+3. Buat halaman untuk menampilkan data Vehicle Type: 
+ 
+
+4. Buat halaman untuk Transaction: 
+ 
+ 
+5. Buat halaman input data Location: 
+ 
+ 
+Jika data disimpan tampil ke halaman data Location: 
+ 
+ 
+ 
+
+Pada halaman Transaction akan tampil Location baru yang nantinya bisa dipilih: 
+ 
+ 
+Tambahkan 2 data Location lagi yaitu Gedung B dan C sehingga halaman Transaction seperti di bawah ini: 
+ 
+ 
+6. Buat halaman input data Vehicle Type: 
+ 
+ 
+ 
+Lokasi Gedung A 
+Lokasi Gedung 
+A, B dan C 
+Jika data disimpan tampil ke halaman data Vehicle Type: 
+ 
+ 
+Pada halaman Transaction akan tampil jenis kendaraan baru yang nantinya bisa dipilih: 
+ 
+ 
+Tambahkan 2 data Vehicle Type lagi yaitu Car dan Truck/Bus/Other sehingga halaman Transaction seperti di bawah ini: 
+ 
+ 
+ 
+Vehicle Type 
+Motor, Mobil 
+dan Truk/Bus 
+Vehicle Type 
+Motor 
+7. Berikut biaya yang sudah diinput ke table Vehicle Type: 
+ 
+Perhitungan biaya parkir: 
+1. Buat Perjamnya sama dengan menit. Jadi jika sudah parkir 1 menit sama dengan parkir 1 jam. 
+2. Jika parkir selama 0 s.d. 24 maka perhitungannya:  
+ Total Bayar = perjam_pertama + perjam_berikutnya dikalikan jumlah jam parkir dikurangi 1 jam.  
+Misalnya motor parkir selama 6 jam maka biayanya adalah Rp 2.000 ditambah Rp 1.000 dikalikan 5 jam sama 
+dengan Rp 7.000.  
+ Jika Total Biaya melebihi max_perhari maka Total Bayar sama dengan nilai max_perhari. 
+Misalnya motor parkir selama 15 jam maka biayanya adalah Rp 2.000 ditambah Rp 1.000 dikalikan 14 sama 
+dengan Rp 16.000. Karena Rp 16.000 melebihi max_hari maka Total Bayarnya menjadi Rp 10.000 (max_perhari 
+motor) 
+3. Jika lama parkir melebihi 24 jam maka Total Bayar dihitung jumlah hari dikalikan 60% dari max_perharinya. 
+Misalnya motor parkir selama 75 jam maka biayanya adalah 75 jam dibagi 24 didapat 3 hari maka Total Bayar sama 
+dengan Rp 10.000 dikalikan 60% sama dengan Rp 6.000. Lalu Rp 6.000 dikalikan 3 hari sama dengan Rp 18.000. Jadi Total 
+Bayarnya adalah Rp 18.000. 
+ 
+8. Kendaraan masuk mengambil Tiket: 
+ 
+ 
+Setelah tombol ENTER VEHICLE diklik: 
+ 
+Gedung A dipilih 
+Motor dipilih 
+Gedung A kapasitas 3 Motor 
+Klik untuk ambil Tiket 
+Kapasitas motor berkurang 1 
+Tiket dicetak 
+Klik disini untuk lihat  Tiket 
+Klik PDF untuk lihat Tiket: 
+ 
+Tiket otomatis tersimpan di storage/public/tickets: 
+ 
+ 
+9. Kendaraan Keluar: 
+ 
+ 
+Jika diklik No Tiketnya: 
+ 
+Klik untuk pilih tiket 
+atau bisa diinput 
+langsung di Ticket 
+Number 
+Langsung terisi otomatis 
+Tinggal isi No Polisinya 
+Klik tombol EXIT VEHICLE 
+Akan tampil biaya yang harus dibayar: 
+ 
+ 
+ 
+ 
+Total Bayar 
+Kapasitas Motor 
+Kembali ditambah 1 
+karena motor sudah 
+keluar 
+Klik VIEW ALL untuk 
+lihat detailnya 
+Total lama parkir 16 jam jadi biaya parkir mengambil nilai 
+max_perhari karena jika dihitung manual menjadi: Rp 
+2.000 + 15 jam dikalikan Rp 1.000 = Rp 17.000 
+Rp 17.000 sudah melebihi max_perhari yaitu Rp 10.000 
+Parkir kendaraan Mobil dan Gedung B lain: 
+ 
+ 
+Setelah tombol ENTER VEHICLE diklik: 
+ 
+ 
+Tiketnya: 
+ 
+ 
+ 
+Kendaraan yang 
+dipilih Mobil 
+Gedung dipilih 
+Gedung B 
+Tiket Baru dibuat 
+Jumlah kapasitas  Mobil 
+berkurang menjadi sisa 2 
+mobil yang bisa parkir di 
+Gedung B 
+Klik untuk lihat Tiket 
+Mobil Keluar: 
+ 
+ 
+ 
+ 
+Total parkir 6 jam dengan perhitungan Rp 3.000 + Rp 2.000 dikalikan 5 jam jadi tarif parkirnya Rp 13.000 
+ 
+Kapasitas Mobil bertambah 
+yang semula 2 menjadi 3 
+Parkir kendaraan Truck/Bus/Other dan Gedung C lain: 
+ 
+ 
+ 
+Tiketnya: 
+ 
+ 
+ 
+ 
+ 
+ 
+Kendaraan yang dipilih 
+Truck/Bus/Other 
+Gedung dipilih 
+Gedung C 
+Tiket Baru dibuat 
+Jumlah kapasitas  Truck/Bus/Other 
+berkurang menjadi sisa 2 
+Truck/Bus/Other yang bisa parkir 
+di Gedung C 
+Klik untuk lihat Tiket 
+Truck/Bus/Other Keluar: 
+ 
+ 
+ 
+ 
+Total parkir 89 jam atau sama dengan 3 hari. Jika parkir lebih dari 1 hari maka dihitung perharinya adalah 60% dari 
+max_perhari yaitu Rp 30.000 dikalikan 60% sama dengan Rp 18.000. Jadi Tarif Parkirnya adalah 3 hari dikalikan Rp 18.000 
+sama dengan Rp 54.000. 
+ 
+ 
+Kapasitas Truck/Bus/Other 
+bertambah yang semula 2 
+menjadi 3 
